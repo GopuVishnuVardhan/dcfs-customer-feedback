@@ -1,0 +1,1 @@
+# CustomerFeedback\n\nTriggers customer feedback on case resolution.\n\n## Details\nPlugin for Illinois DCFS. Registered on incident.
